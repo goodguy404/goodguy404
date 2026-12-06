@@ -1,9 +1,11 @@
 <div align="center">
 
   <!-- Animated Header Banner -->
-  <a href="https://github.com/goodguy404">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+GG404.;CS+Undergrad+%26+Software+Builder.;Founder+%40+Mewaura." alt="Typing SVG" />
-  </a>
+  <p>
+    <a href="https://github.com/mewaura"><img src="https://img.shields.io/badge/Founder-Mewaura-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="Mewaura" /></a>
+    <img src="https://img.shields.io/badge/Focus-SaaS_%26_Dev_Tooling-BB9AF7?style=for-the-badge" alt="Focus" />
+    <img src="https://img.shields.io/badge/OS-macOS-1A1B26?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
+  </p>
 
   <p>
     <a href="https://github.com/mewaura">
