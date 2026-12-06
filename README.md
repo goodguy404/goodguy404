@@ -27,6 +27,5 @@ I spend most of my time splitting focus between Computer Science coursework and 
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=goodguy404&show_icons=true&theme=tokyonight&hide_border=true" alt="GG404's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=goodguy404&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=goodguy404&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
