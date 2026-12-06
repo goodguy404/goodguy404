@@ -31,7 +31,7 @@ I split my time between Computer Science coursework and shipping independent sof
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,html,css,apple,vscode,bash,git,cloudflare&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=java,php,html,css,apple,vscode,bash,git,cloudflare&theme=dark" alt="Tech Stack" />
   </a>
 </div>
 
