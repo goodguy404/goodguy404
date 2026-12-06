@@ -31,7 +31,7 @@ I split my time between Computer Science coursework and shipping independent sof
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,php,html,css,apple,vscode,bash,git,cloudflare&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=java,php,html,css,bash,git,cloudflare&theme=dark" alt="Tech Stack" />
   </a>
 </div>
 
@@ -39,7 +39,7 @@ I split my time between Computer Science coursework and shipping independent sof
 
 | Layer | Tools |
 | :--- | :--- |
-| **Languages & Markup** | Java, HTML5, CSS3, Zsh scripting |
+| **Languages & Markup** | Java, PHP, HTML5, CSS3, Zsh scripting |
 | **Edge & Hosting** | Cloudflare Pages, DNS & Hosting Infrastructure |
 | **Workflow & APIs** | macOS, VS Code, Homebrew, Git, OpenRouter API |
 
